@@ -502,6 +502,10 @@
   }
   .memo-card small{display:block;color:var(--faded);margin-top:6px}
   </style>
+
+<style id="muze-touch-default">/* Prevent unintended double-tap zoom; retain pinch zoom and scrolling. */
+:where(html,body,button,a,input,select,textarea,label,dialog,[role="button"],[onclick]){touch-action:manipulation}
+</style>
 </head>
 <body>
 
